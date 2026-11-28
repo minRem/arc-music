@@ -1,0 +1,9 @@
+ARC Music | synthetic listening-data demonstration
+Input sessions: 4
+Finalized events: 4
+Qualified events (>=30 observed seconds): 3
+Qualified observed seconds: 210.00
+Daily summaries (newest first):
+2026-11-21 | seconds=30.00 | tracks=1 | albums=1 | interface-focus=50.00
+2026-11-20 | seconds=180.00 | tracks=2 | albums=1 | interface-focus=60.00
+Synthetic input only; no Apple Music access or real listening history.

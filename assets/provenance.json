@@ -1,0 +1,66 @@
+[
+  {
+    "file": "assets/style-vinyl.webp",
+    "websiteAsset": "assets/captures/style-vinyl-1920.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "Actual Native UI from the ARC Demo Library (1.1) with original demonstration albums and sample listening records; no real personal Memory.",
+    "statusInSourceManifest": "selected-v1.1",
+    "sha256": "75f11fcd66d4a1c056ee191740d111ad833daeef9d14bd4679a794e9ae01368b"
+  },
+  {
+    "file": "assets/library.webp",
+    "websiteAsset": "assets/captures/library-1920.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "Actual Native UI with original demonstration content; no real personal Memory.",
+    "statusInSourceManifest": "approved-existing",
+    "sha256": "521dcb49f485f329dc9b879c775ef6e514282c26bea029ab43e60c5aed7a1f61"
+  },
+  {
+    "file": "assets/film.webp",
+    "websiteAsset": "assets/captures/film-1920.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "Actual Native UI with original demonstration content; no real personal Memory.",
+    "statusInSourceManifest": "approved-existing",
+    "sha256": "007827189f365d21d313960181f735249cb1b5451ecd0a34adb5e5511097cb70"
+  },
+  {
+    "file": "assets/wall.webp",
+    "websiteAsset": "assets/captures/wall-1920.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "Actual Native UI with original demonstration content; no real personal Memory.",
+    "statusInSourceManifest": "approved-existing",
+    "sha256": "08b54468abd5367b069252ce973db5323489fd4e7a5fbff3c8566925bd278115"
+  },
+  {
+    "file": "assets/moment.webp",
+    "websiteAsset": "assets/captures/moment-1920.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "Actual Native UI with original demonstration content; no real personal Memory.",
+    "statusInSourceManifest": "approved-existing",
+    "sha256": "10fe8c753841254d89245c44c233bb50e0a999fbd75bb4203c614a32545c1964"
+  },
+  {
+    "file": "assets/chapter-v3-opening.webp",
+    "websiteAsset": "assets/captures/chapter-v3-opening-1920.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "Actual Native UI from the ARC Demo Library (1.1) with original demonstration albums and sample listening records; no real personal Memory.",
+    "statusInSourceManifest": "selected-v1.1",
+    "sha256": "33cb458f64dccf6dccec4938714ddaf13f19995199111653c6fff9029e90b368"
+  },
+  {
+    "file": "assets/iphone-playing.webp",
+    "websiteAsset": "assets/captures/iphone-playing-720.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "User-supplied actual Native demo UI in iPhone frame; original demonstration albums and sample records.",
+    "statusInSourceManifest": "approved-iphone-preview",
+    "sha256": "4396ccba64cc441970570e7061e36767495cd1b8f1e83424f4a0f9facd4f17f3"
+  },
+  {
+    "file": "assets/mini-player.webp",
+    "websiteAsset": "assets/captures/mini-player-800.webp",
+    "source": "https://arcmusic.app/",
+    "provenance": "Actual Native UI from the ARC Demo Library (1.1) with original demonstration albums and sample listening records; no real personal Memory.",
+    "statusInSourceManifest": "selected-v1.1",
+    "sha256": "31f36fcb11437df7cc3f2bac28ff090203ae0925e333160298305543064543a1"
+  }
+]

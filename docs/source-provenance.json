@@ -1,0 +1,28 @@
+{
+  "preparedOn": "2026-11-28",
+  "baselineCommit": "4c9909720409c1783ae415ef2346a6e59a971790",
+  "baselineBranch": "main",
+  "files": [
+    {
+      "source": "ARC/Memory/MemoryModels.swift",
+      "sourceSHA256": "43c60a14ed740b25c8a748408ffc290ebfbf7b0ef8dc51e2de95c80af156d171",
+      "included": "examples/listening-data/Sources/ARCListeningData/MemoryModels.swift",
+      "includedSHA256": "99a9d038987c485c82676ec94d56d653a83bcc5f08b041d740ef71481a04d306",
+      "scope": "selected declarations, verbatim"
+    },
+    {
+      "source": "ARC/Memory/ListeningSessionTracker.swift",
+      "sourceSHA256": "31db8555dabbcff7d9db0f200279744df3c756fa006121f123b74afdfe0b63f0",
+      "included": "examples/listening-data/Sources/ARCListeningData/ListeningSessionTracker.swift",
+      "includedSHA256": "31db8555dabbcff7d9db0f200279744df3c756fa006121f123b74afdfe0b63f0",
+      "scope": "complete file, byte-for-byte"
+    },
+    {
+      "source": "ARC/Memory/MemoryBuilders.swift",
+      "sourceSHA256": "3e1d41a51d81d34ac988ffa316ae67bdd60dc44a55ae007e9ee4e5039f80cf05",
+      "included": "examples/listening-data/Sources/ARCListeningData/MemoryBuilders.swift",
+      "includedSHA256": "2f6074a8fc6e152746d17081793adefd26cef62c0a2b3567c8054fc81684b454",
+      "scope": "ListeningDay and four functions, verbatim"
+    }
+  ]
+}

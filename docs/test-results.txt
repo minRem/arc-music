@@ -1,0 +1,46 @@
+Test Suite 'All tests' started at 2026-11-28 12:45:27.627.
+Test Suite 'ARCListeningDataTests.xctest' started at 2026-11-28 12:45:27.628.
+Test Suite 'ListeningDataTests' started at 2026-11-28 12:45:27.628.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testBundledSyntheticReportIsRepeatable]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testBundledSyntheticReportIsRepeatable]' passed (0.007 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testCardArtworkRanksTotalAlbumTimeRatherThanLongestSong]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testCardArtworkRanksTotalAlbumTimeRatherThanLongestSong]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testCheckpointKeepsIdentityAndDoesNotCreditLaterTime]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testCheckpointKeepsIdentityAndDoesNotCreditLaterTime]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testDailySummaryFiltersAndWeightsByObservedDuration]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testDailySummaryFiltersAndWeightsByObservedDuration]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testDailySummaryOrderingAndEmptyInput]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testDailySummaryOrderingAndEmptyInput]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testEqualAlbumTotalsUseIdentityTieBreakRegardlessOfInputOrder]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testEqualAlbumTotalsUseIdentityTieBreakRegardlessOfInputOrder]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testIdentityPrefersCatalogThenLibraryThenNormalizedMetadata]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testIdentityPrefersCatalogThenLibraryThenNormalizedMetadata]' passed (0.001 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLateArtworkHydrationPreservesSessionIdentity]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLateArtworkHydrationPreservesSessionIdentity]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLocalDateUsesSourceTimezoneAtSessionStart]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLocalDateUsesSourceTimezoneAtSessionStart]' passed (0.002 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLongObservationGapIsNotCredited]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLongObservationGapIsNotCredited]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLongPauseSplitsAtResume]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testLongPauseSplitsAtResume]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testMidnightDoesNotRegroupOneEventAcrossDates]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testMidnightDoesNotRegroupOneEventAcrossDates]' passed (0.001 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testMissingWinningArtworkDoesNotSubstituteAnotherAlbum]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testMissingWinningArtworkDoesNotSubstituteAnotherAlbum]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testPauseDoesNotAccumulateWallClockTime]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testPauseDoesNotAccumulateWallClockTime]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testQualificationBoundary]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testQualificationBoundary]' passed (0.001 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testSeekDoesNotCreditSkippedPositionOrSplitTheSession]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testSeekDoesNotCreditSkippedPositionOrSplitTheSession]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testTrackChangeEmitsPreviousEventAndStartsNewIdentity]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testTrackChangeEmitsPreviousEventAndStartsNewIdentity]' passed (0.000 seconds).
+Test Case '-[ARCListeningDataTests.ListeningDataTests testUnflaggedBackwardJumpIsRestart]' started.
+Test Case '-[ARCListeningDataTests.ListeningDataTests testUnflaggedBackwardJumpIsRestart]' passed (0.000 seconds).
+Test Suite 'ListeningDataTests' passed at 2026-11-28 12:45:27.645.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.015 (0.016) seconds
+Test Suite 'ARCListeningDataTests.xctest' passed at 2026-11-28 12:45:27.645.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.015 (0.016) seconds
+Test Suite 'All tests' passed at 2026-11-28 12:45:27.645.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 0.015 (0.018) seconds
+Demo output matches expected-output.txt exactly.

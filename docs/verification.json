@@ -1,0 +1,26 @@
+{
+  "preparedOn": "2026-11-28",
+  "toolchain": "Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)\nTarget: arm64-apple-macosx27.2.0",
+  "localVerification": {
+    "method": "Direct swiftc compilation of the extracted library, executable and the unchanged XCTest source suite, with an equivalent resource bundle accessor provided outside the repository; xcrun xctest executed the test bundle.",
+    "testsExecuted": 18,
+    "testFailures": 0,
+    "demoStdoutMatchesExpected": true,
+    "manifest": "Compiled with PackageDescription API 6.2; valid manifest with three targets.",
+    "swiftPMTest": "Not executed successfully: nested sandbox launch was unavailable in the preparation environment.",
+    "linuxAndHostedCI": "Not run locally; workflow included for post-push execution."
+  },
+  "sourceChecks": {
+    "trackerByteForByte": true,
+    "modelDeclarationsVerbatim": 9,
+    "builderDeclarationsVerbatim": 5
+  },
+  "assetChecks": {
+    "approvedWebsiteImages": 8,
+    "byteForByteCopies": true,
+    "noEmbeddedEXIFOrXMP": true
+  },
+  "relativeDocumentationTargetsChecked": 36,
+  "workspaceUnchanged": true,
+  "releaseDeviceVisualPerformanceValidation": "Not performed for this showcase."
+}

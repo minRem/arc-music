@@ -1,0 +1,399 @@
+{
+  "description": "Hand-authored synthetic observation streams for a standalone showcase. No real users, catalog identifiers or recordings.",
+  "sessions": [
+    {
+      "name": "one qualified minute",
+      "trackID": "synthetic-track-A",
+      "albumID": "synthetic-album-One",
+      "title": "Example Song A",
+      "artist": "Synthetic Artist",
+      "album": "Example Album One",
+      "timeZone": "Europe/London",
+      "samples": [
+        {
+          "at": "2026-11-20T20:00:00Z",
+          "position": 0,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:05Z",
+          "position": 5,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:10Z",
+          "position": 10,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:15Z",
+          "position": 15,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:20Z",
+          "position": 20,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:25Z",
+          "position": 25,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:30Z",
+          "position": 30,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:35Z",
+          "position": 35,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:40Z",
+          "position": 40,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:45Z",
+          "position": 45,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:50Z",
+          "position": 50,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:00:55Z",
+          "position": 55,
+          "playing": true,
+          "seeking": false,
+          "focus": 20
+        },
+        {
+          "at": "2026-11-20T20:01:00Z",
+          "position": 60,
+          "playing": false,
+          "seeking": false,
+          "focus": 20
+        }
+      ]
+    },
+    {
+      "name": "two qualified minutes",
+      "trackID": "synthetic-track-B",
+      "albumID": "synthetic-album-One",
+      "title": "Example Song B",
+      "artist": "Synthetic Artist",
+      "album": "Example Album One",
+      "timeZone": "Europe/London",
+      "samples": [
+        {
+          "at": "2026-11-20T21:00:00Z",
+          "position": 0,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:05Z",
+          "position": 5,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:10Z",
+          "position": 10,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:15Z",
+          "position": 15,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:20Z",
+          "position": 20,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:25Z",
+          "position": 25,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:30Z",
+          "position": 30,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:35Z",
+          "position": 35,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:40Z",
+          "position": 40,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:45Z",
+          "position": 45,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:50Z",
+          "position": 50,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:00:55Z",
+          "position": 55,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:00Z",
+          "position": 60,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:05Z",
+          "position": 65,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:10Z",
+          "position": 70,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:15Z",
+          "position": 75,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:20Z",
+          "position": 80,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:25Z",
+          "position": 85,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:30Z",
+          "position": 90,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:35Z",
+          "position": 95,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:40Z",
+          "position": 100,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:45Z",
+          "position": 105,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:50Z",
+          "position": 110,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:01:55Z",
+          "position": 115,
+          "playing": true,
+          "seeking": false,
+          "focus": 80
+        },
+        {
+          "at": "2026-11-20T21:02:00Z",
+          "position": 120,
+          "playing": false,
+          "seeking": false,
+          "focus": 80
+        }
+      ]
+    },
+    {
+      "name": "short play excluded",
+      "trackID": "synthetic-track-C",
+      "albumID": "synthetic-album-Two",
+      "title": "Example Song C",
+      "artist": "Synthetic Artist",
+      "album": "Example Album Two",
+      "timeZone": "Europe/London",
+      "samples": [
+        {
+          "at": "2026-11-20T22:00:00Z",
+          "position": 0,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-20T22:00:05Z",
+          "position": 5,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-20T22:00:10Z",
+          "position": 10,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-20T22:00:15Z",
+          "position": 15,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-20T22:00:20Z",
+          "position": 20,
+          "playing": false,
+          "seeking": false,
+          "focus": 50
+        }
+      ]
+    },
+    {
+      "name": "another local date",
+      "trackID": "synthetic-track-D",
+      "albumID": "synthetic-album-Two",
+      "title": "Example Song D",
+      "artist": "Synthetic Artist",
+      "album": "Example Album Two",
+      "timeZone": "Europe/London",
+      "samples": [
+        {
+          "at": "2026-11-21T10:00:00Z",
+          "position": 0,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-21T10:00:05Z",
+          "position": 5,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-21T10:00:10Z",
+          "position": 10,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-21T10:00:15Z",
+          "position": 15,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-21T10:00:20Z",
+          "position": 20,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-21T10:00:25Z",
+          "position": 25,
+          "playing": true,
+          "seeking": false,
+          "focus": 50
+        },
+        {
+          "at": "2026-11-21T10:00:30Z",
+          "position": 30,
+          "playing": false,
+          "seeking": false,
+          "focus": 50
+        }
+      ]
+    }
+  ]
+}
