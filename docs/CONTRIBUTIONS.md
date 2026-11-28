@@ -12,7 +12,6 @@ This showcase was prepared with ChatGPT/Codex assistance for documentation, sour
 
 The repository does not give a complete historical accounting of tools used throughout ARC's development and makes no unaided-authorship claim. New showcase tests should not be mistaken for historical full-app verification.
 
-The repository contains no claim of university affiliation, university endorsement, peer review, user-study validation or original statistical research. ARC's listening summaries are descriptive product features; its broader development provides evidence of computational and engineering work.
 
 ## Ownership and distribution
 
